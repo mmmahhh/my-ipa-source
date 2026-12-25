@@ -1,0 +1,204 @@
+{
+  "name": "我的开源软件源",
+  "identifier": "personal.ipa.source",
+  "message": "自动追踪 GitHub Releases 的个人 IPA 软件源，每天更新。",
+  "description": "自动追踪 GitHub Releases 的个人 IPA 软件源，每天更新。",
+  "apps": [
+    {
+      "name": "Nodyssey",
+      "bundleIdentifier": "io.github.nodyssey",
+      "developerName": "5151561",
+      "subtitle": "Nodyssey — an unofficial, open-source Android client for NodeSeek.",
+      "localizedDescription": "Nodyssey — an unofficial, open-source Android client for NodeSeek.",
+      "iconURL": "https://raw.githubusercontent.com/5151561/nodyssey/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "tintColor": "1F1F1F",
+      "version": "1.2.23.1",
+      "versionDate": "2026-12-15T14:15:17+08:00",
+      "versionDescription": "### 修复\n\n- 修复帖子正文中列表项等位置的文字丢失。\n- 修复测评报告中的终端色块缩放时出现竖缝。\n\n\n**Full Changelog**: https://github.com/5151561/nodyssey/compare/v1.2.23...v1.2.23.1\n\n### iOS（未签名，需要自己签）\n\niOS 版还在迁移中，这个 `.ipa` 是测试构建，**没有签名**，双击装不上。\n需要用 AltStore、Sideloadly、TrollStore 或 Xcode，拿你自己的 Apple ID 重新签名后再装。\n免费账号签出来的有效期是 7 天，到期要重签。",
+      "downloadURL": "https://github.com/5151561/nodyssey/releases/download/v1.2.23.1/nodyssey-v1.2.23.1.ipa",
+      "size": 18627200,
+      "versions": [
+        {
+          "version": "1.2.23.1",
+          "buildVersion": "1.2.23.1",
+          "date": "2026-12-15T14:15:17+08:00",
+          "localizedDescription": "### 修复\n\n- 修复帖子正文中列表项等位置的文字丢失。\n- 修复测评报告中的终端色块缩放时出现竖缝。\n\n\n**Full Changelog**: https://github.com/5151561/nodyssey/compare/v1.2.23...v1.2.23.1\n\n### iOS（未签名，需要自己签）\n\niOS 版还在迁移中，这个 `.ipa` 是测试构建，**没有签名**，双击装不上。\n需要用 AltStore、Sideloadly、TrollStore 或 Xcode，拿你自己的 Apple ID 重新签名后再装。\n免费账号签出来的有效期是 7 天，到期要重签。",
+          "downloadURL": "https://github.com/5151561/nodyssey/releases/download/v1.2.23.1/nodyssey-v1.2.23.1.ipa",
+          "size": 18627200
+        },
+        {
+          "version": "1.2.23",
+          "buildVersion": "1.2.23",
+          "date": "2026-12-13T01:33:28+08:00",
+          "localizedDescription": "### 新增\n\n- 可开关共享元素转场与预测性返回。\n\n### 改进\n\n- 列表与帖子详情滚动更流畅。\n- 冷启动、图片加载与内容解析更快。\n- 大图缩放改为按手势焦点缩放。\n- 测评报告原文与终端块对齐更准。\n\n### 修复\n\n- 点开大图不再重新加载、不闪黑。\n- SVG 放大模糊、排版错位与实体丢失。\n- 帖子热评标签显示异常。\n- 帖内刷新后回列表仍提示未读。\n- 超长卡片阴影导致崩溃。\n\n\n**Full Changelog**: https://github.com/5151561/nodyssey/compare/v1.2.22-dev.7...v1.2.23\n\n### iOS（未签名，需要自己签）\n\niOS 版还在迁移中，这个 `.ipa` 是测试构建，**没有签名**，双击装不上。\n需要用 AltStore、Sideloadly、TrollStore 或 Xcode，拿你自己的 Apple ID 重新签名后再装。\n免费账号签出来的有效期是 7 天，到期要重签。",
+          "downloadURL": "https://github.com/5151561/nodyssey/releases/download/v1.2.23/nodyssey-v1.2.23.ipa",
+          "size": 18625931
+        },
+        {
+          "version": "1.2.22",
+          "buildVersion": "1.2.22",
+          "date": "2026-10-09T21:23:20+08:00",
+          "localizedDescription": "### 新增\n\n- 长按图标可随机或固定签到（Android）。\n- 再进帖子直达新回复，并标出分界线。\n- 可给用户写备注，名字旁显示。\n- 可按标题关键词或正则屏蔽帖子。\n- 新帖标题含关键词时通知（Android）。\n- 可追踪帖子，有新回复时通知（Android）。\n- 加密 DNS 可多选服务商，依次回退（Android）。\n- 首页卡片显示最后回复人。\n- 网络出错时可直达网络自检。\n- iOS 支持全屏滑动返回。\n- 测评报告可加入对比，并排比较。\n- 选中文字可在 NodeSeek 搜索（Android）。\n- 长按图标可直达搜索、发帖、通知（Android）。\n- 其他 App 可分享文字图片来发帖（Android）。\n- 剪贴板有帖子链接时提示打开（Android）。\n- 楼层可分享为图片。\n- 可自建表情库，长按图片收藏、订阅、备份。\n- 关注、搜索等页可左右滑动切换 tab。\n- 编辑器可从图床选图插入。\n\n### 改进\n\n- 全新卡片式界面，各页面统一改版。\n- 首页版块编辑分出「未加入首页」。\n- 首页版块条按版块分色。\n- 编辑器工具栏改回单行，右侧渐隐。\n- 楼层更多操作收进底部面板。\n- 推荐阅读改为连续滚动，可跳页。\n- iOS 改用原生底栏，液态玻璃效果。\n- 互动通知按今天、昨天、本周分组。\n- 正文选中点任意处取消，不再闪全选。\n- 首页版块条随滑动实时切换高亮。\n- 编辑框里的表情直接显示成图片。\n- 列表和楼层时间去掉 ago 后缀。\n- NodeImage 可查看和删除已传图片。\n- 添加表情改为独立页面。\n\n### 变更\n\n- 私信去掉 Markdown 开关，始终开启。\n- 首页列表不再显示「已读」字样。\n- 「我的」去掉资产分组，数字直达流水。\n- 正文字号、表情大小滑块改回默认样式。\n- 收藏自动补新回复改为每 6 小时一次。\n- 楼层只点头像和名字才进个人主页。\n\n### 修复\n\n- 自定义图床断开后仍在使用。\n- 图床密钥没存上仍报「已保存」。\n- iOS 自签安装存不住图床和代理密钥。\n- 按下链接时偶发应用无响应。\n- 点指向本帖的链接像没反应。\n- 未登录时通知页大标题收不起来。\n- 测评报告表格行高与对齐错乱。\n- HEIC 原图上传后图床显示不出来。\n- 通知页标题栏收起时会变色。\n- 回复框跳页后返回卡住。\n\n\n**Full Changelog**: https://github.com/5151561/nodyssey/compare/v1.2.22-dev.7...v1.2.22\n\n### iOS（未签名，需要自己签）\n\niOS 版还在迁移中，这个 `.ipa` 是测试构建，**没有签名**，双击装不上。\n需要用 AltStore、Sideloadly、TrollStore 或 Xcode，拿你自己的 Apple ID 重新签名后再装。\n免费账号签出来的有效期是 7 天，到期要重签。",
+          "downloadURL": "https://github.com/5151561/nodyssey/releases/download/v1.2.22/nodyssey-v1.2.22.ipa",
+          "size": 18585830
+        },
+        {
+          "version": "1.2.21",
+          "buildVersion": "1.2.21",
+          "date": "2026-09-13T23:58:40+08:00",
+          "localizedDescription": "### 修复\n\n- 私信、发帖预览、个人空间的表情显示成文本。\n- 去验证打开的页面没有验证，永远验不过。\n- 接口返回网页时误报成需要 Cloudflare 验证。\n- 站点报 503 时误报成需要验证。\n- 偶发 503 先自动重试再报错。\n- 游客看列表和帖子一直 503。\n- 游客打开内版提示需要登录。\n\n\n**Full Changelog**: https://github.com/5151561/nodyssey/compare/v1.2.20...v1.2.21\n\n\n### iOS（未签名，需要自己签）\n\niOS 版还在迁移中，这个 `.ipa` 是测试构建，**没有签名**，双击装不上。\n需要用 AltStore、Sideloadly、TrollStore 或 Xcode，拿你自己的 Apple ID 重新签名后再装。\n免费账号签出来的有效期是 7 天，到期要重签。",
+          "downloadURL": "https://github.com/5151561/nodyssey/releases/download/v1.2.21/nodyssey-v1.2.21.ipa",
+          "size": 21658141
+        },
+        {
+          "version": "1.2.20",
+          "buildVersion": "1.2.20",
+          "date": "2026-09-12T22:37:59+08:00",
+          "localizedDescription": "### 修复\n\n- 首页和搜索排序切不回按回复时间。\n\n\n**Full Changelog**: https://github.com/5151561/nodyssey/compare/v1.2.19...v1.2.20\n\n### iOS（未签名，需要自己签）\n\niOS 版还在迁移中，这个 `.ipa` 是测试构建，**没有签名**，双击装不上。\n需要用 AltStore、Sideloadly、TrollStore 或 Xcode，拿你自己的 Apple ID 重新签名后再装。\n免费账号签出来的有效期是 7 天，到期要重签。",
+          "downloadURL": "https://github.com/5151561/nodyssey/releases/download/v1.2.20/nodyssey-v1.2.20.ipa",
+          "size": 19312093
+        }
+      ],
+      "type": 0
+    },
+    {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer",
+      "subtitle": "Run iOS apps without actually installing them!",
+      "localizedDescription": "Run iOS apps without actually installing them!",
+      "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon1024.png",
+      "tintColor": "2F6BFF",
+      "version": "3.8.16",
+      "versionDate": "2026-12-19T00:08:57+08:00",
+      "versionDescription": "[预发布 nightly]\n**Commit:** [8db91242de6e8aba139bbb97dcd897dc7ea6294b](https://github.com/LiveContainer/LiveContainer/commit/8db91242de6e8aba139bbb97dcd897dc7ea6294b)\n**Message:** Fix #1797, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/50333973155/attempts/1).",
+      "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+      "size": 3073366,
+      "versions": [
+        {
+          "version": "3.8.16",
+          "buildVersion": "3.8.16",
+          "date": "2026-12-19T00:08:57+08:00",
+          "localizedDescription": "[预发布 nightly]\n**Commit:** [8db91242de6e8aba139bbb97dcd897dc7ea6294b](https://github.com/LiveContainer/LiveContainer/commit/8db91242de6e8aba139bbb97dcd897dc7ea6294b)\n**Message:** Fix #1797, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/50333973155/attempts/1).",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+          "size": 3073366
+        },
+        {
+          "version": "3.8.0",
+          "buildVersion": "3.8.0",
+          "date": "2026-07-17T15:44:20+08:00",
+          "localizedDescription": "# ⚠️This build is OUTDATED. Please use [nightly version](https://github.com/LiveContainer/LiveContainer/releases/tag/nightly) instead.\r\n\r\n# LiveContainer 3.8.0\r\n\r\n> [!Warning]\r\n> The standalone version requires **SideStore 0.6.2+** or **AltStore 2.2.1+** for installation.\r\n> To install LiveContainer with built-in SideStore (`LiveContainer+SideStore.ipa`), please use [Impactor](https://github.com/khcrysalis/Impactor) or [iloader](https://github.com/nab138/iloader). See [our installation guide](https://livecontainer.github.io/docs/installation/lc_sidestore) for details.\r\n\r\n# New Features\r\n\r\n## Storage Management\r\n\r\n- Added a new storage management view with a breakdown of app bundles, containers, temporary files, app group data, tweaks, and other files. (Hidden apps' size is included in \"other\" section until unlocked)\r\n- Added per-app storage details, including app bundle size, container sizes, and last-used date.\r\n- Added actions to clean temporary files and caches, including guest app caches and LiveContainer's own caches.\r\n\r\n## Multiple LiveContainers\r\n- Added configurable launch priority for multiple LiveContainer instances, making shared-app shortcuts choose available instances in the order you prefer. (#1367)\r\n\r\n## Share to Apps in LiveContainer\r\nAdded a share extension to LiveContainer. When you share a URL or a file from iOS's share sheet, LiveContainer will ask which app you would like to open the URL/file in, so the old share to LiveContainer shortcut method is no longer needed. When an ipa file is shared in this way, LiveContainer will ask if you want to install it in LiveContainer or in the built-in SideStore (if installed) (#1357)\r\n\r\n## Multitasking\r\n\r\n- Added per-app multitask preferences. Each app can now follow the global setting, always launch in multitask mode, or avoid multitask mode. (#1208)\r\n- Improved multitask dock behavior: the dock can be made smaller, hidden more cleanly, and has improved padding. (#1228, #1250)\r\n- Added more multitask window animations and improved native-window scene handling.\r\n- URL schemes and `open-url` payloads can be passed to already-running multitask apps and native windows.\r\n\r\n## JIT\r\n- Added StosDebug support as a JIT enabler.\r\n\r\n## TweakLoader\r\nYou can now disable tweaks in the \"Tweaks\" page in LiveContainer's UI. by @SAOMDVN\r\n\r\n# Improvements\r\n- Added support for manually setting a container's IDFV. (#1194)\r\n- IDFV spoofing works even when Tweakloader is not loaded.\r\n- Reworked signing logic for tweaks and app installation, with multithreaded signing support.\r\n- Download alerts now block tab switching while a download is in progress.\r\n- Crash reports are shown in a sheet instead of a large alert for better performance on newer iOS versions.\r\n- Add a \"Clear Notification\" button (#1388)\r\n- Added some popular NSBonjourServices keys so apps can discover AirPlay devices and remote pairing pairable hosts in the local network. (#1417)\r\n\r\n# Bug Fixes\r\n\r\n- Fixed `livecontainer://open-url` dropping the deep link when launching an app from a cold start. (#1339)\r\n- Fixed the Add to Home Screen menu failing or behaving incorrectly by replacing the SwiftUI context menu implementation. (#1209)\r\n- Fixed a crash when opening Container Preferences if the app did not contain an `en.lproj` path. (#1239)\r\n- Fixed apps and AltStore sources not being searchable in some cases. (#1365, #1368)\r\n- Fixed converting a shared app back to private after aborting an install with the same bundle identifier, which could leave stale container state behind. (#1347)\r\n- Fixed shortcuts and JIT flows getting stuck on a busy LiveContainer instance instead of using another available instance. (#1386)\r\n- Fixed file picker not workings for some apps because Tweakloader is not loaded after enabling \"Hide LiveContainer from dyld API\". (#1430)\r\n- Fixed several app launch compatibility issues on iOS 26.5 beta, and some multitask/JIT app launches. (#1300, #1310, #1329)\r\n- Fixed multitask keyboard focus issues on iOS 17.4+",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+          "size": 4707271
+        },
+        {
+          "version": "3.7.2",
+          "buildVersion": "3.7.2",
+          "date": "2026-02-27T12:18:41+08:00",
+          "localizedDescription": "> [!Warning]\r\n> The standalone version requires **SideStore 0.6.2+** or **AltStore 2.2.1+** for installation.\r\n> To install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use [Impactor](https://github.com/khcrysalis/Impactor) or [iloader](https://github.com/nab138/iloader). See [our installation guide](https://livecontainer.github.io/docs/installation/lc_sidestore) for details.\r\n\r\n>[!Note]\r\n> This a minor release that solves the following issues in version 3.7.0 and adds the following features. For more information, please see [3.7.0 release note](https://github.com/LiveContainer/LiveContainer/releases/tag/3.7.0).\r\n\r\n## Bug Fixes\r\n\r\n- Fix an issue where built-in SideStore may freeze on launch (#1158)\r\n- Fix the ipa of another LiveContainer not generating in LiveContainer+SideStore builds after SideStore's massive codebase change (#1184)\r\n- Fix the new Launch App Shortcut does not work below iOS 18 (#1159)\r\n- The Launch App Shortcut now reports meaningful errors\r\n- Fix crash when using external container in multitasking mode\r\n- Fix process hangs when debugging multitask private apps\r\n\r\n## New Features\r\n- The \"Tap top of the view to scroll to top\" action can be passed through to multitasking guest apps.",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer.ipa",
+          "size": 4523860
+        },
+        {
+          "version": "3.7.0",
+          "buildVersion": "3.7.0",
+          "date": "2026-02-19T11:17:54+08:00",
+          "localizedDescription": "# LiveContainer 3.7.0\r\n\r\n> [!Warning]\r\n> The standalone version requires **SideStore 0.6.2+** or **AltStore 2.2.1+** for installation.\r\n> We recommend installing LiveContainer + SideStore using [Impactor](https://github.com/khcrysalis/Impactor) or [iloader](https://github.com/nab138/iloader). See [our installation guide](https://livecontainer.github.io/docs/installation/lc_sidestore) for details.\r\n\r\nHappy Spring Festival / Lunar New Year! After six months of development, we’re excited to release **LiveContainer 3.7.0**. This update introduces several powerful new features, including the Launch App Shortcut, iOS 26 JIT script support, external containers, native icon generation, and more.\r\n\r\n\r\n# New Features\r\n\r\n## Launch App Shortcut\r\n\r\n> [!Note]\r\n> This feature requires LiveContainer to be installed with at least the **LaunchAppExtension** and **LaunchAppExtensionHelper** extension. iOS 16+ is supported.\r\n\r\nA new extension allows apps to launch instantly without opening the LiveContainer main interface (for apps that are not locked, hidden, or JIT-required). Once configured, the shortcut prepares the runtime environment and selects an available LiveContainer instance to launch the app directly.\r\n\r\nThis reduces extra relaunches and jumps and typically saves 1~2 seconds per launch.\r\n\r\nSee the [setup guide](https://livecontainer.github.io/docs/guides/add-to-home-screen) for instructions.\r\n\r\n## JIT\r\n\r\nSupport for iOS 26 JIT scripts has been added by @Vishram1123. Scripts can be configured in app-specific settings and loaded automatically on iOS 26+.\r\n\r\nThe **“StikDebug in another LiveContainer”** option has been fixed, allowing StikDebug to run within LiveContainer. When launching a JIT-required app, LiveContainer will automatically detect StikDebug, launch it in an available container, and pass all required parameters — including scripts — to enable JIT.\r\n\r\nIn addition, when enabling JIT for multitasked app, LiveContainer will prioritize launching StikDebug as a multitask app to save app slot usage. (TODO: this doesn’t automatically minimize StikDebug after enabling JIT, might be added later)\r\n\r\nBe sure to convert StikDebug into a shared app before use.\r\n\r\n\r\n## External Containers\r\n\r\n> [!Note]\r\n> Containers stored on external media (portable drives, SMB shares, etc.) are unsupported by many apps and may cause instability or crashes.\r\n\r\nYou can now use external folders as app containers. This is useful if you want to manage app data through a file manager while still accessing it in LiveContainer, or if you want maintain container access when an app is shared.\r\n\r\nTo configure this, open:\r\n\r\n**App-Specific Settings → Select External Data Folder**\r\n\r\n## Native Icons\r\n\r\nLiveContainer now generates icons using native iOS libraries. On iOS 18+, this enables proper Light, Dark, and Original (Liquid Glass) icon rendering. These icons can also be saved for home screen shortcuts.\r\n\r\n## Multitasking Improvements\r\n\r\n* Added **“Skip app terminate screen”** (by @boa-z)\r\n* Added **”Single Window Mode”** to minimize other apps when a maximized app is brought to front\r\n* Launch URL schemes can now be passed to multitasking apps. Passing URL between multitask apps can be controlled via **”Redirect URL to Host”** switch\r\n* Launching Private Apps is now possible. By default, apps launched with private container is only given sandbox access to its own data container folder. You can change it in developer settings.\r\n* Changed animations a little bit\r\n\r\n## AltStore Source Support\r\n\r\nBasic AltSource support has been implemented by @StephenDev0. Sources can be added using:\r\n\r\n```\r\nlivecontainer://sources?url=<URL>\r\n```\r\n\r\n## Other Additions\r\n\r\n* App remarks are now supported (by @WingCH)\r\n* Decrypted apps can now be installed via `itms-services` links (by @WingCH)\r\n\r\n# Bug Fixes\r\n\r\n* Fixed iOS 26.4b1 compatibility (#1152)\r\n* Fixed crashes caused by `-[NSUserDefaults synchronize]` returning NO\r\n* Fixed signing crashes when apps contain too many libraries ",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.0/LiveContainer.ipa",
+          "size": 4521039
+        },
+        {
+          "version": "3.6.1",
+          "buildVersion": "3.6.1",
+          "date": "2025-08-19T12:15:32+08:00",
+          "localizedDescription": "# ⚠️This version ⚠️REQUIRES⚠️ SideStore 0.6.2+ / AltStore 2.2.1+ to install.\r\n>[!Note]\r\n> This a minor release that solves the following issues in version 3.6.0 and adds the following features. For more information, please see [3.6.0 release note](https://github.com/LiveContainer/LiveContainer/releases/tag/3.6.0).\r\n\r\n- Fixed an issue where symbol offset caches were not reset after an iOS update, causing crashes. Fixes #765 #757 #760  \r\n- Fixed a bug where window controls could appear behind the status bar if the app was terminated while in full-screen mode with the dock hidden. Fixes #742  \r\n- Fixed an issue preventing the built-in SideStore from deactivating apps. Fixes #725  \r\n- Fixed a problem where LiveContainer failed to locate certain symbols in dyld on iPad 7 running iOS 18.6. Fixes #746  \r\n- Fixed a crash that could occur when LiveContainer attempted to check if another instance of LiveContainer was running. Fixes #751  \r\n- Fixed an issue where LiveContainer tries to open private app in another LiveContainer if an app is running in the primary LiveContainer.\r\n\r\n# New Features\r\n- On iPad, LiveContainer will now only open a new window in full-screen mode if LiveContainer itself is already in full-screen mode.  \r\n- The \"Fix File Picker and Local Notifications\" option has been split into three separate options: **Fix File Picker**, **Fix Local Notifications**, and **Use LiveContainer's Bundle ID**. Implements #739  \r\n\r\n# Localization\r\n- Updated translations: Arabic, Japanese, Polish, and Brazilian Portuguese.  \r\n- Added Korean translation, contributed by @Dr-Sauce.",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.6.1/LiveContainer.ipa",
+          "size": 4232092
+        }
+      ],
+      "type": 0
+    },
+    {
+      "name": "AniCh",
+      "bundleIdentifier": "app.anich",
+      "developerName": "Sle2p",
+      "subtitle": "一个支持超分辨率的在线动漫弹幕APP。多平台，多番剧源，多弹幕，高清无广告。追番看番必备软件。",
+      "localizedDescription": "一个支持超分辨率的在线动漫弹幕APP。多平台，多番剧源，多弹幕，高清无广告。追番看番必备软件。",
+      "iconURL": "https://raw.githubusercontent.com/Sle2p/AniCh/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+      "tintColor": "3A8DFF",
+      "version": "1.5.32",
+      "versionDate": "2026-12-19T21:42:45+08:00",
+      "versionDescription": "- 新增热度、评分排序\r\n- 新增季度筛选\r\n- 新增最近更新加载更多功能\r\n- 修复共享元素过渡动画异常的问题\r\n- 修复弹弹PLAY弹幕获取失败的问题\r\n- 重构反馈功能\r\n- 适配应用协议\r\n~~~\r\nanich://bangumi/32186\r\nanich://b/32186\r\nanich://play/32186/1\r\nanich://search/进击的巨人\r\nanich://site/bgm/454684\r\nanich://open?site=tmdb&id=224207\r\nani://b/32186\r\nanime://b/32186\r\nac://b/32186\r\nch://b/32186\r\n~~~",
+      "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ios-no_sign-1.5.32.ipa",
+      "size": 41738581,
+      "versions": [
+        {
+          "version": "1.5.32",
+          "buildVersion": "1.5.32",
+          "date": "2026-12-19T21:42:45+08:00",
+          "localizedDescription": "- 新增热度、评分排序\r\n- 新增季度筛选\r\n- 新增最近更新加载更多功能\r\n- 修复共享元素过渡动画异常的问题\r\n- 修复弹弹PLAY弹幕获取失败的问题\r\n- 重构反馈功能\r\n- 适配应用协议\r\n~~~\r\nanich://bangumi/32186\r\nanich://b/32186\r\nanich://play/32186/1\r\nanich://search/进击的巨人\r\nanich://site/bgm/454684\r\nanich://open?site=tmdb&id=224207\r\nani://b/32186\r\nanime://b/32186\r\nac://b/32186\r\nch://b/32186\r\n~~~",
+          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ios-no_sign-1.5.32.ipa",
+          "size": 41738581
+        },
+        {
+          "version": "1.5.31",
+          "buildVersion": "1.5.31",
+          "date": "2026-12-16T13:56:05+08:00",
+          "localizedDescription": "- 回退Flutter版本解决部分用户卡顿、闪退的问题\r\n- 修复鸿蒙平台无法保存图片的问题",
+          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-ios-no_sign-1.5.31.ipa",
+          "size": 41666992
+        },
+        {
+          "version": "1.5.30",
+          "buildVersion": "1.5.30",
+          "date": "2026-12-15T12:23:25+08:00",
+          "localizedDescription": "- 升级Flutter版本\r\n- 新增全局字体大小调节功能\r\n- 新增过渡动画\r\n- 新增共享元素过渡动画\r\n- 观看记录在长按删除的基础上添加单独的删除按钮",
+          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.30/anich-ios-no_sign-1.5.30.ipa",
+          "size": 25307024
+        },
+        {
+          "version": "1.5.29",
+          "buildVersion": "1.5.29",
+          "date": "2026-12-03T08:07:41+08:00",
+          "localizedDescription": "- 新增消息中心\r\n- 新增显示未识别剧集的功能\r\n- 新增番剧纠错功能\r\n- 新增网络图片缓存功能\r\n- 新增缓存清理功能\r\n- 观看记录页面新增搜索功能\r\n- 观看记录页面新增云端/本地/画廊(本地)\r\n- 安卓平台新增帧率设置功能\r\n- 优化性能\r\n- 优化错误页UI\r\n- 修复退出播放页面时系统媒体控制器不消失的问题\r\n- 修复安卓平台应用内更新没有存储权限的问题\r\n- 尝试修复平板会变成TV模式的问题",
+          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.29/anich-ios-no_sign-1.5.29.ipa",
+          "size": 41583725
+        },
+        {
+          "version": "1.5.28",
+          "buildVersion": "1.5.28",
+          "date": "2026-11-27T09:01:29+08:00",
+          "localizedDescription": "- 播放信息中新增软硬解码状态显示功能\r\n- 画廊来源地址支持点击复制\r\n- 修复画廊每次打开详情评论都会重新加载的问题\r\n- 修复部分线路花屏或缺少前几秒画面的问题\r\n- 修复处于画中画模式时弹幕开关被隐藏的问题\r\n- 修复打开线路面板导致界面卡死的问题\r\n- 修复线路面板部分视频无法正确探测大小的问题\r\n- 修复线路面板无法正确显示错误码的问题\r\n- 修复触控板无法双指滑动滚动的问题 (#107)\r\n- 升级battery_plus的版本 (#106)",
+          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.28/anich-ios-no_sign-1.5.28.ipa",
+          "size": 41232889
+        }
+      ],
+      "type": 0
+    },
+    {
+      "name": "iReloc",
+      "bundleIdentifier": "com.ireloc.ios",
+      "developerName": "copymuse",
+      "subtitle": "iOS accessory-level location simulator(Virtual Accessory GPS) ",
+      "localizedDescription": "iOS accessory-level location simulator(Virtual Accessory GPS) ",
+      "iconURL": "https://raw.githubusercontent.com/copymuse/iReloc/main/docs/icon.png",
+      "tintColor": "4A90E2",
+      "version": "1.1.0",
+      "versionDate": "2026-12-10T20:20:10+08:00",
+      "versionDescription": "- **Anti-Reselling & Disclaimer**: Added clear anti-reselling notices and legal disclaimers.\r\n- **Fixed Plaintext MFi-v3 Credential Exposure in IPA**: Removed plaintext `MFi/` files from the `.ipa` bundle and switched to encrypted embedded credential protection.\r\n- **Comprehensive AI-Assisted UI & UX Polish**: Refined the UI and interaction experience across all screens with AI assistance for a cleaner interface and smoother, friendlier interactions.\r\n- **Anti-Snapback & Background Keep-Alive Enhancements**: Eliminated void-fix gaps during live updates and soft reconnects, added high-authority distant NMEA output, smooth micro-drift, `CLBackgroundActivitySession` authorization guards, and expanded `gs-loc` anti-snapback rules.\r\n- **Copy & Localization Refinements**: Polished user-facing copy across all 6 languages into clear, plain guidance and added Settings navigation hints to the PiP refresh overlay.",
+      "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
+      "size": 6845016,
+      "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "1.1.0",
+          "date": "2026-12-10T20:20:10+08:00",
+          "localizedDescription": "- **Anti-Reselling & Disclaimer**: Added clear anti-reselling notices and legal disclaimers.\r\n- **Fixed Plaintext MFi-v3 Credential Exposure in IPA**: Removed plaintext `MFi/` files from the `.ipa` bundle and switched to encrypted embedded credential protection.\r\n- **Comprehensive AI-Assisted UI & UX Polish**: Refined the UI and interaction experience across all screens with AI assistance for a cleaner interface and smoother, friendlier interactions.\r\n- **Anti-Snapback & Background Keep-Alive Enhancements**: Eliminated void-fix gaps during live updates and soft reconnects, added high-authority distant NMEA output, smooth micro-drift, `CLBackgroundActivitySession` authorization guards, and expanded `gs-loc` anti-snapback rules.\r\n- **Copy & Localization Refinements**: Polished user-facing copy across all 6 languages into clear, plain guidance and added Settings navigation hints to the PiP refresh overlay.",
+          "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
+          "size": 6845016
+        }
+      ],
+      "type": 0
+    }
+  ]
+}
