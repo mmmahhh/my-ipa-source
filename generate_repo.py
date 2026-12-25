@@ -65,29 +65,6 @@ APPS = [
         "tintColor": "1F1F1F",
     },
     {
-        "repo": "LiveContainer/LiveContainer",
-        "name": "LiveContainer",
-        "bundleIdentifier": "com.kdt.livecontainer",
-        # 只选独立版 LiveContainer.ipa，排除 LiveContainer+SideStore.ipa
-        "assetRegex": r"^LiveContainer\.ipa$",
-        # 官方说明稳定版 3.8.0 已过时，推荐使用 nightly，所以这里包含预发布
-        "includePrereleases": True,
-        "versionFromIpa": True,  # nightly 标签不是版本号，从 ipa 里读真实版本
-        "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon1024.png",
-        "tintColor": "2F6BFF",
-    },
-    # 如果想要内置 SideStore 的版本，把下面这段的注释去掉即可（注意它和上面
-    # 的 LiveContainer 是同一个 Bundle ID，部分签名工具可能会把两者当成同一个应用）：
-    # {
-    #     "repo": "LiveContainer/LiveContainer",
-    #     "name": "LiveContainer + SideStore",
-    #     "bundleIdentifier": "com.kdt.livecontainer",
-    #     "assetRegex": r"^LiveContainer\+SideStore\.ipa$",
-    #     "includePrereleases": True,
-    #     "versionFromIpa": True,
-    #     "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon1024.png",
-    # },
-    {
         "repo": "Sle2p/AniCh",
         "name": "AniCh",
         "bundleIdentifier": "app.anich",
@@ -104,6 +81,16 @@ APPS = [
         "includePrereleases": False,
         "iconURL": "https://raw.githubusercontent.com/copymuse/iReloc/main/docs/icon.png",
         "tintColor": "4A90E2",
+    },
+    {
+        "repo": "bggRGjQaUbCoE/PiliPlus",
+        "name": "PiliPlus",
+        "bundleIdentifier": "com.example.piliplus",
+        # 每个 Release 只有一个 iOS 包，文件名形如 PiliPlus_ios_2.2.1+5655.ipa
+        "assetRegex": r"^PiliPlus_ios_.*\.ipa$",
+        "includePrereleases": False,
+        "iconURL": "https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+        "tintColor": "FB7299",
     },
 ]
 
