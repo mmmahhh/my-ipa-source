@@ -92,6 +92,26 @@ APPS = [
         "iconURL": "https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
         "tintColor": "FB7299",
     },
+    {
+        "repo": "Predidit/Kazumi",
+        "name": "Kazumi",
+        "bundleIdentifier": "com.example.kazumi",
+        # 每个 Release 有多个平台的包，iOS 包文件名形如 Kazumi_ios_2.5.1_no_sign.ipa
+        "assetRegex": r"^Kazumi_ios_.*\.ipa$",
+        "includePrereleases": False,
+        "iconURL": "https://raw.githubusercontent.com/Predidit/Kazumi/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+        "tintColor": "4C9A6A",
+    },
+    {
+        "repo": "Aidoku/Aidoku",
+        "name": "Aidoku",
+        "bundleIdentifier": "app.aidoku.Aidoku",
+        # 每个 Release 只有一个 iOS 包，文件名固定为 Aidoku.ipa
+        "assetRegex": r"^Aidoku\.ipa$",
+        "includePrereleases": False,
+        "iconURL": "https://raw.githubusercontent.com/Aidoku/Aidoku/main/Aidoku/App/Resources/Assets.xcassets/AppIcon.appiconset/Icon.png",
+        "tintColor": "3478F6",
+    },
 ]
 
 USER_AGENT = "my-ipa-repo-generator"
